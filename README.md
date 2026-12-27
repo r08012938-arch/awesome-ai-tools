@@ -20,6 +20,9 @@ The goal is to help people discover useful AI tools for learning, coding, writin
 - "Canva AI" (https://www.canva.com/) — AI-powered design and creative tools.
 - "Adobe Firefly" (https://firefly.adobe.com/) — Generative AI tools for creative work.
 
+🎬 AI Video
+- "LobbyClip" (https://www.lobbyclip.com/) — Creates Hotel Lobby-style duo clips from two photos; paid MP4 video exports with one-time purchases.
+
 🎵 AI Audio & Music
 
 - Add useful AI music, voice, and audio tools here.
