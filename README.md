@@ -9,6 +9,7 @@ The goal is to help people discover useful AI tools for learning, coding, writin
 - "ChatGPT" (https://chatgpt.com/) — AI assistant for learning, writing, brainstorming, and more.
 - "Google Gemini" (https://gemini.google.com/) — AI assistant for research, writing, and productivity.
 - "Claude" (https://claude.ai/) — AI assistant for writing, analysis, and coding.
+ - "Seb AI" (https://sebaioffical.lovable.app) — Free AI chat, no sign-up; free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models with tools and reasoning.
 
 💻 AI Coding
 
